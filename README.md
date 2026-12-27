@@ -1,2 +1,5 @@
-# codeaibc-asif-commander-freshkart
-COMMANDER FRESHKART by Asif
+# COMMANDER FRESHKART
+
+Built by **Asif** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/asif/commander-freshkart/
